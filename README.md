@@ -22,7 +22,7 @@ Rui Song<sup>2*</sup>,
 
 ### Environment
 
-Our code was developed and tested on Linux with Python 3.10.8, PyTorch 2.1.2+cu121, Torchvision 0.16.2+cu121, and Detectron2 0.6 (built from source). The dependency versions specified in `requirements.txt` match our working environment.
+Our code was developed and tested on Linux with Python 3.10.8, PyTorch 2.1.2+cu121, Torchvision 0.16.2+cu121, and Detectron2 0.6 (built from source). The Python package versions are specified in `requirements.txt`.
 
 Create and activate a Python environment:
 
@@ -58,7 +58,7 @@ sh make.sh
 cd ../../../..
 ```
 
-Verify the installation from the repository root:
+Verify the installation:
 
 ```bash
 python -c "import torch, detectron2, cv2; print(torch.__version__, torch.cuda.is_available())"
@@ -71,7 +71,7 @@ Download the following datasets and extract them into the repository root.
 
 | Dataset | Download |
 | --- | --- |
-| DAVSOR (Ours) | Coming soon |
+| DAVSOR (Ours) | [Google Drive](https://drive.google.com/file/d/13B-eJ5ssCK61VFnk1J4pXFjcTxwPaH-X/view?usp=sharing) |
 | RVSOD | [Google Drive](https://drive.google.com/file/d/1eH-wHzw4CPmIg88vTXqP4GuAUNhmtpKU/view?usp=sharing) |
 
 ## Configurations
@@ -102,21 +102,11 @@ python train_net.py --config-file "$DAVSOR_CFG" --num-gpus 4 \
 
 To train on a different dataset or with a different backbone, modify `--config-file` accordingly.
 
-## Model Zoo
-
-We provide trained model checkpoints and corresponding prediction maps for evaluation.
-
-| Dataset | Backbone | Checkpoint | Predictions |
-| --- | --- | --- | --- |
-| DAVSOR | Swin-S | Coming soon | Coming soon |
-| RVSOD | Swin-S | Coming soon | Coming soon |
-| DAVSOR | ResNet-50 | Coming soon | Coming soon |
-
 ## Inference
 
 To evaluate a trained model, first generate the predicted saliency ranking maps.
 
-Alternatively, you can download our precomputed predictions from the Model Zoo and proceed directly to evaluation.
+Alternatively, you can download our precomputed predictions from Google Drive and proceed directly to evaluation.
 
 ```bash
 python tools/export_davsor_instance_rank.py \
@@ -128,6 +118,8 @@ python tools/export_davsor_instance_rank.py \
 ```
 
 Specify the trained checkpoint using `--weights` and update `--config-file`, `--davsor-root`, and `--output-dir` accordingly.
+
+Our trained weights can be downloaded from here.
 
 ## Evaluation
 
