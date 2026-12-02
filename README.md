@@ -90,7 +90,7 @@ R50_CFG=configs/davsor/instance-segmentation/maskformer2_R50_instance_temporal_m
 
 LoTAS was trained using four NVIDIA RTX 4090D GPUs.
 
-Download the COCO instance segmentation pretrained weights and place them in `pretrained/`.
+Download the COCO instance segmentation pretrained [weights](https://drive.google.com/drive/folders/1CI_0E2MFB-Vt5-WghTFgNGoCNHMrky9G?usp=sharing) and place them in `pretrained/`.
 
 To train LoTAS with a Swin-S backbone on DAVSOR, run:
 
