@@ -1,0 +1,10 @@
+_BASE_: ../../davsor/instance-segmentation/maskformer2_swin_small_coco_instance_temporal_memory_ms_last_change_cdf01_pairwise04_aux_bs4_5k.yaml
+DATASETS:
+  TRAIN: ("rvsod_instance_train",)
+  TEST: ("rvsod_instance_val",)
+INPUT:
+  DATASET_MAPPER_NAME: "rvsod_temporal_instance"
+  TEMPORAL:
+    CLIP_LEN: 12
+    CLIP_STRIDE: 1
+OUTPUT_DIR: "./output/rvsod_instance/maskformer2_swin_small_coco_instance_temporal_memory_ms_last_change05_cdf01_pairwise04_aux_bs4_clip12_5k"

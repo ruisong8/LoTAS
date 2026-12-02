@@ -1,0 +1,38 @@
+_BASE_: maskformer2_R101_bs8_30k.yaml
+MODEL:
+  WEIGHTS: "pretrained/model_final_3c8ec9.pkl"
+  RESNETS:
+    DEPTH: 50
+  MASK_FORMER:
+    ORDINAL_WEIGHT: 0.1
+    ORDINAL_PAIRWISE_WEIGHT: 0.4
+    ORDINAL_PAIRWISE_RHO: 1.0
+    ORDINAL_LOSS_TYPE: "cdf"
+    ORDINAL_DEEP_SUPERVISION: True
+    ORDINAL_SMOOTH_L1_BETA: 1.0
+    ORDINAL_RANK_SCORES: [8.0, 7.0, 6.0, 5.0, 4.0, 3.0, 2.0, 1.0]
+    ORDINAL_RANK_WEIGHTS: []
+    CHANGE_WEIGHT: 0.5
+    CHANGE_DEEP_SUPERVISION: True
+    TEMPORAL:
+      ENABLED: True
+      NUM_MEMORY_QUERIES: 5
+      MEMORY_TOPK: 5
+      MEMORY_SCORE_THRESH: 0.3
+      DETACH_MEMORY_UPDATE: True
+      ENHANCE_LEVELS: 3
+      REFINE_CLASS: False
+      MEMORY_FEATURE_SOURCE: "multi_scale_last"
+INPUT:
+  DATASET_MAPPER_NAME: "davsor_temporal_instance"
+  TEMPORAL:
+    CLIP_LEN: 3
+    CLIP_STRIDE: 1
+SOLVER:
+  IMS_PER_BATCH: 4
+  BASE_LR: 0.00001
+  MAX_ITER: 5000
+  CHECKPOINT_PERIOD: 500
+TEST:
+  EVAL_PERIOD: 500
+OUTPUT_DIR: "./output/davsor_instance/maskformer2_R50_instance_temporal_memory_ms_last_change_cdf01_pairwise04_aux_bs4_5k"

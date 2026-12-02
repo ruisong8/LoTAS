@@ -1,0 +1,4 @@
+_BASE_: maskformer2_swin_small_bs8_30k.yaml
+MODEL:
+  WEIGHTS: "pretrained/maskformer2_swin_small_coco_instance_model_final_1e7f22.pkl"
+OUTPUT_DIR: "./output/davsor_instance/maskformer2_swin_small_coco_instance_bs8_30k"

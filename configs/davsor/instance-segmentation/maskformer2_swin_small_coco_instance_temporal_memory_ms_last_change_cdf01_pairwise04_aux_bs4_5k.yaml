@@ -1,0 +1,49 @@
+_BASE_: maskformer2_swin_small_coco_instance_bs8_30k.yaml
+SOLVER:
+  BASE_LR: 1.0e-05
+  MAX_ITER: 5000
+  CHECKPOINT_PERIOD: 500
+  IMS_PER_BATCH: 4
+TEST:
+  EVAL_PERIOD: 500
+OUTPUT_DIR: ./output/davsor_instance/maskformer2_swin_small_coco_instance_temporal_memory_ms_last_change_cdf01_pairwise04_aux_bs4_5k
+MODEL:
+  MASK_FORMER:
+    TEMPORAL:
+      ENABLED: true
+      NUM_MEMORY_QUERIES: 5
+      MEMORY_TOPK: 5
+      MEMORY_SCORE_THRESH: 0.3
+      DETACH_MEMORY_UPDATE: true
+      ENHANCE_LEVELS: 3
+      REFINE_CLASS: false
+      REFINE_WEIGHT: 0.1
+      MATCH_IOU_THRESH: 0.5
+      REFINE_SCORE_THRESH: 0.7
+      REFINE_GATE_INIT: -6.0
+      REFINE_DELTA_SCALE: 0.25
+      REFINE_SCORE_TEMP: 10.0
+      MEMORY_FEATURE_SOURCE: multi_scale_last
+    ORDINAL_WEIGHT: 0.1
+    ORDINAL_PAIRWISE_WEIGHT: 0.4
+    ORDINAL_PAIRWISE_RHO: 1.0
+    ORDINAL_LOSS_TYPE: cdf
+    ORDINAL_DEEP_SUPERVISION: true
+    ORDINAL_SMOOTH_L1_BETA: 1.0
+    ORDINAL_RANK_SCORES:
+    - 8.0
+    - 7.0
+    - 6.0
+    - 5.0
+    - 4.0
+    - 3.0
+    - 2.0
+    - 1.0
+    ORDINAL_RANK_WEIGHTS: []
+    CHANGE_WEIGHT: 0.5
+    CHANGE_DEEP_SUPERVISION: true
+INPUT:
+  DATASET_MAPPER_NAME: davsor_temporal_instance
+  TEMPORAL:
+    CLIP_LEN: 3
+    CLIP_STRIDE: 1
