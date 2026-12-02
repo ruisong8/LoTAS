@@ -106,7 +106,7 @@ To train on a different dataset or with a different backbone, modify `--config-f
 
 To evaluate a trained model, first generate the predicted saliency ranking maps.
 
-Alternatively, you can download our precomputed predictions from Google Drive and proceed directly to evaluation.
+Alternatively, you can download our precomputed predictions from [Google Drive](https://drive.google.com/drive/folders/1xffYa3TES-Qbzl9VmoBgkOr3l8eTjeBO?usp=sharing) and proceed directly to evaluation.
 
 ```bash
 python tools/export_davsor_instance_rank.py \
@@ -119,7 +119,7 @@ python tools/export_davsor_instance_rank.py \
 
 Specify the trained checkpoint using `--weights` and update `--config-file`, `--davsor-root`, and `--output-dir` accordingly.
 
-Our trained weights can be downloaded from here.
+Our trained weights can be downloaded from [here](https://drive.google.com/drive/folders/1CtRqSYm4BAm4kCOr0gMAI2AnMnrtb5hp?usp=sharing).
 
 ## Evaluation
 
