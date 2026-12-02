@@ -146,3 +146,14 @@ We also thank [RVSOD](https://github.com/Pchank/Ranking-Video-Salient-Object-Det
 ## Citation
 
 If you find our work useful in your research, please consider citing our paper.
+```bibtex
+@misc{lin2026modelinglongtermmemorytemporal,
+      title={Modeling Long-Term Memory and Temporal Attention Shifts for Video Salient Object Ranking with a New Benchmark}, 
+      author={Jiaying Lin and Rui Song and Huankang Guan and Shuanglin Li and Shuquan Ye and Rynson W. H. Lau},
+      year={2026},
+      eprint={2203.17257},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2203.17257}, 
+}
+```
