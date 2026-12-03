@@ -18,6 +18,11 @@ Rui Song<sup>2*</sup>,
 
 **AAAI 2027** [Paper](https://arxiv.org/abs/2203.17257)
 
+<div align="center">
+  <img src="assets/visual.png"/>
+  <img src="assets/dataset.png"/>
+</div>
+
 ## Installation
 
 ### Environment
