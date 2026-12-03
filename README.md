@@ -1,24 +1,34 @@
-
 # LoTAS
 
-**Modeling Long-Term Memory and Temporal Attention Shifts for Video Salient Object Ranking with a New Benchmark**
+<h2>Modeling Long-Term Memory and Temporal Attention Shifts for Video Salient Object Ranking with a New Benchmark</h2>
 
-[Jiaying Lin](https://jiaying.link/)<sup>1,3*</sup>,
+<span class="author-block">
+<a href="https://jiaying.link/">Jiaying Lin</a><sup>1,3*</sup>,
+</span>
+<span class="author-block">
 Rui Song<sup>2*</sup>,
-[Huankang Guan](https://github.com/guanhuankang)<sup>3</sup>,
-[Shuanglin Li](https://huixingruo.github.io/personal-homepage/#projects)<sup>2</sup>,
-[Shuquan Ye](https://shuquanye.com/)<sup>2†</sup>,
-[Rynson W.H. Lau](https://www.cs.cityu.edu.hk/~rynson/)<sup>3†</sup>
-
+</span>
+<span class="author-block">
+<a href="https://github.com/guanhuankang">Huankang Guan</a><sup>3</sup>,
+</span>
+<span class="author-block">
+<a href="https://huixingruo.github.io/personal-homepage/#projects">Shuanglin Li</a><sup>2</sup>,
+</span>
+<span class="author-block">
+<a href="https://shuquanye.com/">Shuquan Ye</a><sup>2†</sup>,
+</span>
+<span class="author-block">
+<a href="https://www.cs.cityu.edu.hk/~rynson/">Rynson W.H. Lau</a><sup>3†</sup>
+</span>
+<br>
 <sup>1</sup>The Hong Kong University of Science and Technology,
 <sup>2</sup>Shenzhen Loop Area Institute,
 <sup>3</sup>City University of Hong Kong
-
-\* Equal contribution. † Corresponding authors.
-
-**AAAI 2027** [Paper](https://arxiv.org/abs/2203.17257)
+<br>
+<sub>* Equal contribution. † Corresponding authors.</sub>
 
 <div align="center">
+<br>
   <img src="assets/visual.png"/>
   <img src="assets/dataset.png"/>
 </div>
