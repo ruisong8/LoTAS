@@ -148,9 +148,22 @@ python eval_davsor_sor.py \
 
 Set `--pred-root` to the directory containing the predicted saliency ranking maps and `--davsor-root` to the dataset root.
 
-## Additional Resources
+## Baseline Predictions
 
-Coming soon.
+For reproducibility and future research, we provide the prediction maps of the competing methods evaluated in our paper. 
+You can evaluate these predictions using our unified evaluation scripts `eval_davsor_sor.py` and `eval_rvsod_sor.py`.
+
+| Method | RVSOD | DAVSOR |
+| :--- | :---: | :---: |
+| ASRNet | [Download](https://drive.google.com/file/d/1EkZ33DYYh9eqbgaH1wv20Vbbmm2CC4W8/view?usp=sharing) | [Download](https://drive.google.com/file/d/1JHVIvT44nyU86v7qBX1Cb_zzrLsY96O1/view?usp=sharing) |
+| IRSR | - | [Download](https://drive.google.com/file/d/1IpKZktW6Dj1ssK7_-eUl-vEH8CDR7aQF/view?usp=sharing) |
+| OCOR | [Download](https://drive.google.com/file/d/1pqKvcO-YSW6pfvB9qY5fY1sDg1DoitEU/view?usp=sharing) | [Download](https://drive.google.com/file/d/1BTr8nSfGX8S_cw_XaeA52EkT4LhMc4c6/view?usp=sharing) |
+| SeqRank | [Download](https://drive.google.com/file/d/1L4fS5nhPBbqI0tVJZcN9TSiIiqVA78ps/view?usp=sharing) | [Download](https://drive.google.com/file/d/1nWBSZkhzlUYclmVOPoqQxmNiNH__ht8f/view?usp=sharing) |
+| DSGNN | [Download](https://drive.google.com/file/d/1PNIC9c8eNWav4bQ_e-ozEsovunkQoU9h/view?usp=sharing) | [Download](https://drive.google.com/file/d/1y6eIevV7xZAX_cjRXU4THAF63BLH5MPv/view?usp=sharing) |
+| QAGNet | [Download](https://drive.google.com/file/d/1lIcBgFCzzfHzjrkPWyOryWMZ3fqExaH4/view?usp=sharing) | [Download](https://drive.google.com/file/d/1U5FDvHL4-HFM1Sx1_qmPFmGF_N2phWaK/view?usp=sharing) |
+| SVSNet | [Download](https://drive.google.com/file/d/1stTXpxwAoWe2MhUdztT6E17txmV7aYJu/view?usp=sharing) | [Download](https://drive.google.com/file/d/1ronjYHwdi_c3qS5U86vRREaHIvzMOuWd/view?usp=sharing) |
+| MSG | [Download](https://drive.google.com/file/d/1yy0VlMHOZdLfd1BRB90xqNfnpXez3SX5/view?usp=sharing) | [Download](https://drive.google.com/file/d/1FXmif-6du4VWA0d3ypVzyy0gepgY2x7P/view?usp=sharing) |
+
 
 ## Acknowledgments
 
