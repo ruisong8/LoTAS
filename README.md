@@ -150,7 +150,7 @@ Set `--pred-root` to the directory containing the predicted saliency ranking map
 
 ## Baseline Predictions
 
-For reproducibility and future research, we provide the prediction maps of the competing methods. 
+We also provide the prediction maps of the competing methods. 
 You can evaluate these predictions using our unified evaluation scripts `eval_davsor_sor.py` and `eval_rvsod_sor.py`.
 
 | Method | RVSOD | DAVSOR |
