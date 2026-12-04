@@ -1,0 +1,124 @@
+{"split": "Training_Set", "video_id": "select_0079", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0141", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0174", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0186", "salient_object_categories": ["建筑"]}
+{"split": "Training_Set", "video_id": "select_0194", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Training_Set", "video_id": "select_0199", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0212", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Training_Set", "video_id": "select_0217", "salient_object_categories": ["动物", "人造物体"]}
+{"split": "Training_Set", "video_id": "select_0232", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0234", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0254", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0256_1", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0273", "salient_object_categories": ["人", "人造物体"]}
+{"split": "Training_Set", "video_id": "select_0277", "salient_object_categories": ["自然物体"]}
+{"split": "Training_Set", "video_id": "select_0296", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0307", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Training_Set", "video_id": "select_0316", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0328_1", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0330", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0345", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0352", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0365", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0398", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0408", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0415", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0429", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0449", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0496", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Training_Set", "video_id": "select_0521", "salient_object_categories": ["动物", "交通工具"]}
+{"split": "Training_Set", "video_id": "select_0534", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0536", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0557", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0567", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0578", "salient_object_categories": ["人"]}
+{"split": "Training_Set", "video_id": "select_0590_1", "salient_object_categories": ["动物"]}
+{"split": "Training_Set", "video_id": "select_0600", "salient_object_categories": ["动物"]}
+{"split": "Validation_Set", "video_id": "select_0053", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0057", "salient_object_categories": ["人", "人造物体"]}
+{"split": "Validation_Set", "video_id": "select_0145", "salient_object_categories": ["交通工具"]}
+{"split": "Validation_Set", "video_id": "select_0169", "salient_object_categories": ["动物"]}
+{"split": "Validation_Set", "video_id": "select_0192", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0194_1", "salient_object_categories": ["交通工具"]}
+{"split": "Validation_Set", "video_id": "select_0218", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0219", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0257", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0290", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0302", "salient_object_categories": ["交通工具"]}
+{"split": "Validation_Set", "video_id": "select_0321_1", "salient_object_categories": ["动物"]}
+{"split": "Validation_Set", "video_id": "select_0354", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0412", "salient_object_categories": ["人造物体"]}
+{"split": "Validation_Set", "video_id": "select_0441", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0474", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0503", "salient_object_categories": ["动物"]}
+{"split": "Validation_Set", "video_id": "select_0523", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0543", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0552", "salient_object_categories": ["动物"]}
+{"split": "Validation_Set", "video_id": "select_0554", "salient_object_categories": ["动物"]}
+{"split": "Validation_Set", "video_id": "select_0570", "salient_object_categories": ["人"]}
+{"split": "Validation_Set", "video_id": "select_0577", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Validation_Set", "video_id": "select_0590_3", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0001", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0004", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0012", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0024", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0031", "salient_object_categories": ["交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0032", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0068", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0072", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0125", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0136", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0167", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0177", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0182", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0187", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0189_1", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0193", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0208", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0223", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0227", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0236", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0241", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0244", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0247", "salient_object_categories": ["交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0256", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0275", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0283", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0285", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0297", "salient_object_categories": ["交通工具", "人造物体"]}
+{"split": "Testing_Set", "video_id": "select_0328", "salient_object_categories": ["人", "人造物体"]}
+{"split": "Testing_Set", "video_id": "select_0329", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0332", "salient_object_categories": ["交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0333", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0345_1", "salient_object_categories": ["人", "人造物体"]}
+{"split": "Testing_Set", "video_id": "select_0368", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0427", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0446", "salient_object_categories": ["人", "动物", "交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0458", "salient_object_categories": ["人", "交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0460", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0467", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0572", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0590_2", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0606", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0607", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0609", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0613", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0614", "salient_object_categories": ["交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0622", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0624", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0637", "salient_object_categories": ["人", "人造物体"]}
+{"split": "Testing_Set", "video_id": "select_0641", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0653", "salient_object_categories": ["动物"]}
+{"split": "Testing_Set", "video_id": "select_0663", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0665", "salient_object_categories": ["人造物体"]}
+{"split": "Testing_Set", "video_id": "select_0666", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0669", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0671", "salient_object_categories": ["人", "人造物体"]}
+{"split": "Testing_Set", "video_id": "select_0672", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0674", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0675", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0675_1", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0676", "salient_object_categories": ["人"]}
+{"split": "Testing_Set", "video_id": "select_0687", "salient_object_categories": ["交通工具"]}
+{"split": "Testing_Set", "video_id": "select_0689", "salient_object_categories": ["人", "动物"]}
+{"split": "Testing_Set", "video_id": "select_0694", "salient_object_categories": ["人"]}
