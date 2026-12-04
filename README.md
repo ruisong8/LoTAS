@@ -169,7 +169,7 @@ You can evaluate these predictions using our unified evaluation scripts `eval_da
 
 Our implementation is built upon [Mask2Former](https://github.com/facebookresearch/Mask2Former) and [Detectron2](https://github.com/facebookresearch/detectron2). Our DAVSOR benchmark is derived from [DAVSOD](https://github.com/DengPingFan/DAVSOD).
 
-We also thank [RVSOD](https://github.com/Pchank/Ranking-Video-Salient-Object-Detection) and [MSG](https://github.com/zyf-815/VSOR) for releasing their code.
+We also thank [RVSOD and SVSNet](https://github.com/Pchank/Ranking-Video-Salient-Object-Detection), [MSG](https://github.com/zyf-815/VSOR), [ASRNet](https://github.com/SirisAvishek/Attention_Shift_Ranks), [IRSR](https://github.com/dragonlee258079/Saliency-Ranking), [OCOR](https://github.com/GrassBro/OCOR), [SeqRank](https://github.com/guanhuankang/SeqRank), [DSGNN](https://github.com/Wu-ZJ/DSGNN), [QAGNet](https://github.com/EricDengbowen/QAGNet) for releasing their code.
 
 ## Citation
 
