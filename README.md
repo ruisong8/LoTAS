@@ -164,6 +164,7 @@ You can evaluate these predictions using our unified evaluation scripts `eval_da
 | SVSNet | [Download](https://drive.google.com/file/d/1stTXpxwAoWe2MhUdztT6E17txmV7aYJu/view?usp=sharing) | [Download](https://drive.google.com/file/d/1ronjYHwdi_c3qS5U86vRREaHIvzMOuWd/view?usp=sharing) |
 | MSG | [Download](https://drive.google.com/file/d/1yy0VlMHOZdLfd1BRB90xqNfnpXez3SX5/view?usp=sharing) | [Download](https://drive.google.com/file/d/1FXmif-6du4VWA0d3ypVzyy0gepgY2x7P/view?usp=sharing) |
 
+We also provide our reproducible implementation of [MSG](https://github.com/ruisong8/VSOR-repro).
 
 ## Acknowledgments
 
