@@ -18,12 +18,13 @@ Rui Song<sup>2*</sup>,
 <a href="https://shuquanye.com/">Shuquan Ye</a><sup>2†</sup>,
 </span>
 <span class="author-block">
-<a href="https://www.cs.cityu.edu.hk/~rynson/">Rynson W.H. Lau</a><sup>3†</sup>
+<a href="https://www.cs.cityu.edu.hk/~rynson/">Rynson W.H. Lau</a><sup>4†</sup>
 </span>
 <br>
 <sup>1</sup>The Hong Kong University of Science and Technology,
 <sup>2</sup>Shenzhen Loop Area Institute,
-<sup>3</sup>City University of Hong Kong
+<sup>3</sup>City University of Hong Kong,
+<sup>4</sup>City University of Hong Kong (Dongguan)
 <br>
 <sub>* Equal contribution. † Corresponding authors.</sub>
 
